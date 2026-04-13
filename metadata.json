@@ -1,0 +1,5 @@
+{
+  "name": "A-Share ETF Quant Backtester",
+  "description": "A high-performance A-share ETF quantitative backtesting platform.",
+  "requestFramePermissions": []
+}
